@@ -1,0 +1,245 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+* {
+    font-family: "Open Sans", sans-serif;
+
+}
+
+* {
+    padding: 0px;
+    margin: 0px;
+
+}
+
+img {
+    max-width: 100%;
+}
+
+.common-button {
+    background-color: #fd6e0a;
+    padding: 10px 20px;
+    border-radius: 12px;
+    font-weight: bold;
+    font-size: 22px;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.common-button2 {
+    background-color: white;
+    padding: 10px 20px;
+    border-radius: 12px;
+    font-weight: bold;
+    font-size: 22px;
+    color: #fd6e0a;
+    border: 1px solid #fd6e0a;
+    cursor: pointer;
+
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.logo {
+    font-weight: bold;
+}
+
+.logo-A {
+    color: #fd6e0a;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 5px;
+}
+
+ul {
+    display: flex;
+    list-style: none;
+    gap: 18px;
+    align-items: center;
+}
+
+ul li a {}
+
+/* here section */
+
+
+.hero-parent-root {
+    background-color: #f6e1d2;
+
+}
+
+.hero-parent {
+    align-items: center;
+    /* justify-content: space-between; */
+    display: flex;
+}
+
+.hero-left {}
+
+.hero-left h2 {
+    font-weight: bold;
+    font-size: 40px;
+}
+
+.hero-left p {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.hero-left-p1 {
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.hero-left-btn {
+    margin-top: 12px;
+}
+
+/* About us  */
+.about-parent {
+    background-color: #f6e1d2;
+    margin: 70px auto;
+    border-radius: 10px;
+    padding: 75px;
+    text-align: center;
+}
+
+.about-parent p {
+    margin: 20px 0px;
+}
+
+.about-box-parent {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.about-box-parent .box {
+    background-color: #fbd5b9;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+/* whati do start */
+.what-i-do-parent {
+    text-align: center;
+    margin-top: 10px;
+    padding: 30px;
+}
+
+.what-i-do-parent p {
+    margin: 22px auto;
+    margin-bottom: 35px;
+}
+
+.what-i-do-card-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+
+}
+
+.what-i-do-card-container .what-i-do-card {
+    border: 2px solid #fd6e0a;
+    padding: 8px;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.what-i-do-card-container .what-i-do-card h2 {
+    margin: 8px 0px;
+    padding: 10px;
+}
+
+.what-i-do-card-container .what-i-do-card p {
+    color: #757575;
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+
+/* my gallery start */
+.my-gallery-parent {
+    text-align: center;
+}
+
+.gallery {
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: 250px;
+    gap: 8px;
+    grid-template-areas:
+        "one two three"
+        "four two six"
+        "four five six";
+}
+
+.gallery img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+
+.box-1 {
+    grid-area: one;
+}
+
+.box-2 {
+    grid-area: two;
+}
+
+.box-3 {
+    grid-area: three;
+}
+
+.box-4 {
+    grid-area: four;
+}
+
+.box-5 {
+    grid-area: five;
+}
+
+.box-6 {
+    grid-area: six;
+}
+/* footer start */
+.footer-parent{
+    text-align: center;
+    display: grid;
+    grid-template-columns:repeat(2,1fr);
+    margin-top: 70px;
+    padding: 20px;
+    justify-content: space-between;
+    gap: 15px;
+    background-color: #fbd5b9 ;
+    border-radius: 10px;
+}
+footer form{
+    padding:20px ;
+}
+footer form input{
+    border: none;
+    outline: none;
+    background-color: white;
+    padding: 8px 15px;
+    border-radius: 8px;
+    display: block;
+    width: 100%;
+    margin-bottom: 8px;
+}
+.footer-left p{
+    margin: 10px 0px;
+}
+.font-awesome{
+    color: #fd6e0a;
+    font-size: 25px;
+}
